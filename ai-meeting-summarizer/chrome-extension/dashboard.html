@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Meeting Dashboard - TEAM VISION7</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<h1 class="title">📄 Meeting Summaries</h1>
+
+<div class="layout">
+
+    <!-- LEFT SIDE — MEETING SUMMARY LIST -->
+    <div id="list" class="list-container">
+        Loading summaries...
+    </div>
+
+    <!-- RIGHT SIDE — CHATBOT PANEL -->
+    <div class="chat-container">
+        
+        <h2 class="chat-title">🤖 Ask AI About Meeting</h2>
+
+        <!-- CHAT MESSAGES -->
+        <div id="chat-box" class="chat-box">
+            <div class="empty-chat">Select a meeting to begin chat</div>
+        </div>
+
+        <!-- 🔥 SUGGESTION CHIPS (ADDED) -->
+        <div id="suggestions" class="hidden"></div>
+
+        <!-- CHAT INPUT AREA -->
+        <div class="chat-input-area">
+            <input id="chat-input" type="text" 
+                   placeholder="Ask something about the meeting..." disabled>
+            <button id="send-btn" disabled>Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<footer class="footer">TEAM VISION7</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

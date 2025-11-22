@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Meeting Summarizer</title>
+
+<style>
+
+body {
+    margin: 0;
+    width: 330px;
+    height: 500px;
+    background: linear-gradient(160deg, #e8fdf4 0%, #f7fffb 60%, #ffffff 100%);
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 16px;
+}
+
+/* CARD */
+.card {
+    width: 90%;
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    text-align: center;
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ROBOT */
+.robot {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 12px auto;
+    position: relative;
+}
+
+.robot-head {
+    width: 90px;
+    height: 60px;
+    background: #e3f2fd;
+    border-radius: 12px;
+    margin: auto;
+    border: 2px solid #90caf9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.eye {
+    width: 14px;
+    height: 14px;
+    background: #1565c0;
+    border-radius: 50%;
+    margin: 0 6px;
+}
+
+.robot-body {
+    width: 65px;
+    height: 45px;
+    background: #bbdefb;
+    border-radius: 10px;
+    margin: 5px auto;
+    border: 2px solid #90caf9;
+}
+
+.robot-arm {
+    width: 10px;
+    height: 38px;
+    background: #90caf9;
+    border-radius: 8px;
+    position: absolute;
+    right: -12px;
+    top: 10px;
+    transform-origin: top center;
+    animation: wave 2s ease-in-out infinite;
+}
+
+@keyframes wave {
+    0%   { transform: rotate(0deg); }
+    40%  { transform: rotate(-18deg); }
+    80%  { transform: rotate(0deg); }
+    100% { transform: rotate(-18deg); }
+}
+
+/* TEXT */
+h2 {
+    font-size: 20px;
+    color: #1a237e;
+    margin-bottom: 14px;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* BUTTONS — Corporate Blue */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#start {
+    background: #1976d2;
+    color: white;
+}
+#start:hover {
+    background: #145ea8;
+}
+
+#stop {
+    background: #d32f2f;
+    color: white;
+}
+#stop:hover {
+    background: #b12727;
+}
+
+#status {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #37474f;
+}
+
+.dashboard-link {
+    text-decoration: none;
+    color: #1976d2;
+    font-weight: 600;
+    margin-top: 12px;
+    display: block;
+}
+
+.dashboard-link:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    margin-top: 12px;
+    color: #546e7a;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="robot">
+        <div class="robot-head">
+            <div class="eye"></div>
+            <div class="eye"></div>
+        </div>
+        <div class="robot-body"></div>
+        <div class="robot-arm"></div>
+    </div>
+
+    <h2>AI Meeting Summarizer</h2>
+
+    <input type="email" id="email" placeholder="Enter your email" />
+
+    <button id="start">Start Recording</button>
+    <button id="stop" disabled>Stop Recording</button>
+
+    <div id="status">Ready</div>
+
+    <a href="dashboard.html" class="dashboard-link" target="_blank">📄 Open Dashboard</a>
+</div>
+
+<div class="footer">TEAM VISION7</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

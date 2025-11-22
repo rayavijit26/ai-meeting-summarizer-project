@@ -1,0 +1,12 @@
+const d = document.createElement("div");
+d.textContent = "AI Meeting Summarizer Active";
+d.style.position="fixed";
+d.style.bottom="20px";
+d.style.right="20px";
+d.style.background="black";
+d.style.color="white";
+d.style.padding="10px";
+d.style.borderRadius="10px";
+d.style.zIndex="999999";
+document.body.appendChild(d);
+setTimeout(()=>d.remove(),3000);
